@@ -1,6 +1,6 @@
 {
 	"name": "@stern9/typed-env",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Validate environment variables against a schema and get a fully typed config object",
 	"keywords": [
 		"env",
